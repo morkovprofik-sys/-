@@ -1,0 +1,9 @@
+{
+  "appId": "com.shashki3d.game",
+  "appName": "Шашки 3D",
+  "webDir": "www",
+  "backgroundColor": "#17121f",
+  "android": {
+    "backgroundColor": "#17121f"
+  }
+}
